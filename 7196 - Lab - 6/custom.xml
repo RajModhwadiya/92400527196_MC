@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="5sp">
+
+    <ImageView
+        android:id="@+id/c_i_profile"
+        android:layout_width="50sp"
+        android:layout_height="50sp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:layout_marginLeft="10sp"
+        />
+    
+    <TextView
+        android:id="@+id/c_t_data"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data"
+        android:textSize="20sp"
+        android:layout_toRightOf="@id/c_i_profile"
+        android:layout_marginLeft="10sp"
+        />
+    <TextView
+        android:id="@+id/c_b_bdata"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="bottomdata"
+        android:textSize="20sp"
+        android:layout_below="@+id/c_t_data"
+        android:layout_toRightOf="@+id/c_i_profile"
+        android:layout_marginLeft="10sp"
+        />
+    </RelativeLayout>
+</LinearLayout>
