@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:stretchColumns="1">
+
+    <!-- Table Heading -->
+    <TableRow>
+        <TextView
+            android:text="ID"
+            android:textStyle="bold"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="Name"
+            android:textStyle="bold"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="Marks"
+            android:textStyle="bold"
+            android:padding="10dp" />
+    </TableRow>
+
+    <!-- First Row -->
+    <TableRow>
+        <TextView
+            android:text="1"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="Raj"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="95"
+            android:padding="10dp" />
+    </TableRow>
+
+    <!-- Second Row -->
+    <TableRow>
+        <TextView
+            android:text="2"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="Samat"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="90"
+            android:padding="10dp" />
+    </TableRow>
+
+    <!-- Third Row -->
+    <TableRow>
+        <TextView
+            android:text="3"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="Kana"
+            android:padding="10dp" />
+
+        <TextView
+            android:text="90"
+            android:padding="10dp" />
+    </TableRow>
+
+</TableLayout>
